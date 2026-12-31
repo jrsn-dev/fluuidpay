@@ -11,7 +11,7 @@
           </a>
           <p class="text-sm text-text-dim leading-relaxed mb-4 max-w-xs">Plataforma completa de integração de pagamentos para empresas que querem crescer.</p>
           <span class="text-xs text-slate-600">© 2024 PayIntegra. Todos os direitos reservados.</span>
-          <a href="https://fluidy.site/" class="block mt-4" aria-label="Fluidy Agência Digital"><img src="/fluidy-agencia-digital.svg" alt="Fluidy Agência Digital" class="w-32 h-auto" width="128" height="32" loading="lazy"></a>
+          <a href="https://fluidy.site/" class="block mt-4" aria-label="Fluidy Agência Digital"><img src="/fluidy-agencia-digital.svg" alt="Fluidy Agência Digital" class="w-32 h-auto" width="128" height="42" loading="lazy"></a>
         </div>
         
         <div v-for="col in columns" :key="col.title" class="footer-col">
